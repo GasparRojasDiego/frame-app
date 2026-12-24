@@ -1,10 +1,10 @@
 {
-  "version": "0.1.13",
-  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.13/Wire-0.1.13.apk",
-  "sha256": "c5a45fbf533b1abd4a6659c597bef12c06d0c109c514e1302101942b7e595f2b",
-  "size": 7236790,
+  "version": "0.1.14",
+  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.14/Wire-0.1.14.apk",
+  "sha256": "0aa285887c5c7e981ce35c3f19bf425d5a1e35a410a88a8249c88b14dcf0937b",
+  "size": 7237950,
   "date": "2026-12-24",
   "minimum": "0.1.0",
-  "notes": "Tus notas, a salvo de más cosas: si dos equipos o una IA cambian la misma nota a la vez, Wire junta los cambios o guarda las dos versiones; una nota movida o borrada en otro equipo ya no vuelve; y si algo se borra de golpe, te dice cuáles archivos son antes de tocar nada. Puedes restaurar un respaldo en una carpeta nueva, desconectar a todas las IA con un botón y ver la misma nota en dos paneles que se editan a la vez. Sin el foco, Wire deja de dibujar y casi no gasta procesador. Se actualiza solo cuando su ventana está cerrada.",
-  "notes_en": "Your notes are safe from more things: if two devices or an AI change the same note at once, Wire merges the changes or keeps both versions; a note moved or deleted on another device no longer comes back; and if many files vanish at once, it tells you which ones before touching anything. You can restore a backup into a new folder, disconnect every AI with one button, and edit the same note in two panes at once. Without focus, Wire stops drawing and uses almost no processor. It updates itself only while its window is closed."
+  "notes": "Muchos arreglos pequeños: el grafo se recupera solo si Windows reinicia la tarjeta gráfica, el clic derecho en un enlace ya no lo abre, los atajos no actúan detrás de un cuadro, las Bases conservan su segundo orden y filtran bien por enlaces, y Wire vuelve a mostrarse cuando la actualizas tú. Si la dirección de las actualizaciones falla, prueba con otra.",
+  "notes_en": "Many small fixes: the graph recovers by itself if Windows resets the graphics card, right-clicking a link no longer opens it, shortcuts do nothing behind a dialog, Bases keep their second sort and filter by links correctly, and Wire shows itself again when you update it. If the update address fails, it tries another one."
 }

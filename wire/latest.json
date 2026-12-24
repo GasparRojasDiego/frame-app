@@ -1,16 +1,16 @@
 {
-  "version": "0.1.13",
-  "notes": "Tus notas, a salvo de más cosas: si dos equipos o una IA cambian la misma nota a la vez, Wire junta los cambios o guarda las dos versiones; una nota movida o borrada en otro equipo ya no vuelve; y si algo se borra de golpe, te dice cuáles archivos son antes de tocar nada. Puedes restaurar un respaldo en una carpeta nueva, desconectar a todas las IA con un botón y ver la misma nota en dos paneles que se editan a la vez. Sin el foco, Wire deja de dibujar y casi no gasta procesador. Se actualiza solo cuando su ventana está cerrada.",
-  "pub_date": "2026-12-24T06:23:07Z",
+  "version": "0.1.14",
+  "notes": "Muchos arreglos pequeños: el grafo se recupera solo si Windows reinicia la tarjeta gráfica, el clic derecho en un enlace ya no lo abre, los atajos no actúan detrás de un cuadro, las Bases conservan su segundo orden y filtran bien por enlaces, y Wire vuelve a mostrarse cuando la actualizas tú. Si la dirección de las actualizaciones falla, prueba con otra.",
+  "pub_date": "2026-12-24T07:25:34Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.13/Wire_0.1.13_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZnZteTA2U2NyZUFseE1MTlljaWNmdEVIajVPTFVOVmJOWkhEKzZ2aGkxcmc0SUx1a0Vxd1NSQTJNa0ZrZUZxS1ViRENYbkdvUTk1THd2dnlQd3hYYnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkyNDcwCWZpbGU6V2lyZV8wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpvRy9LSTIrYjJpUmtieGd3Mkp3bURIY0JJUUp2bGVpOXNFMXBlbGorV1pLcVhTZ3k3Z1Y0c0V4b2pjVnE3OW5xL21sN0pTOFZrNzNjNnJ0M2VzVWJDdz09Cg=="
+      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.14/Wire_0.1.14_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZnJWRko3VzRUbEhzaWwxOGNOU3E0c3lwM25LYnBGU2RleWxlWVF1ZWxoZHRqdVdZeTFVbEMzMFUxekQrcUIzUk1yNHRUUksySUhqWTYzZUZNS1VqblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk2NTY4CWZpbGU6V2lyZV8wLjEuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNApzWnVtZW9nUmZndzZBby94TnJHd2cyRUhOUjgxWDI1QUJrV0JianFXTmdEbnFXcmlUMHlCc2FRQ2s2NTliWTA4VEhoWE8wL2xZYndnUE0zSzZ2Q3FEZz09Cg=="
     }
   },
   "wire": {
-    "size": 5189215,
+    "size": 5174888,
     "minimum": "0.1.0",
-    "notes_en": "Your notes are safe from more things: if two devices or an AI change the same note at once, Wire merges the changes or keeps both versions; a note moved or deleted on another device no longer comes back; and if many files vanish at once, it tells you which ones before touching anything. You can restore a backup into a new folder, disconnect every AI with one button, and edit the same note in two panes at once. Without focus, Wire stops drawing and uses almost no processor. It updates itself only while its window is closed."
+    "notes_en": "Many small fixes: the graph recovers by itself if Windows resets the graphics card, right-clicking a link no longer opens it, shortcuts do nothing behind a dialog, Bases keep their second sort and filter by links correctly, and Wire shows itself again when you update it. If the update address fails, it tries another one."
   }
 }
