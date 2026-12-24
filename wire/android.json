@@ -1,10 +1,10 @@
 {
-  "version": "0.1.16",
-  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.16/Wire-0.1.16.apk",
-  "sha256": "3e51d51ba2916ac4a5c6fd35860eac4956dddf3bf1978e754fa2def8be09698e",
-  "size": 7235674,
+  "version": "0.1.17",
+  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.17/Wire-0.1.17.apk",
+  "sha256": "f7ae2fb4c018064ad6b31e74d74eb5c4c07b51690c8d14e36d72014d81a3daaf",
+  "size": 7224418,
   "date": "2026-12-24",
   "minimum": "0.1.0",
-  "notes": "Wire más ligero: menos código, menos peso y menos memoria con la ventana abierta. El fondo usa menos tarjeta gráfica y el editor abre antes. Se fueron tres animaciones de fondo que casi nadie usa y la búsqueda de bóvedas de Obsidian; el color propio usa ahora el selector del sistema.",
-  "notes_en": "A lighter Wire: less code, a smaller app and less memory with the window open. The background uses less of the graphics card and the editor opens sooner. Three little-used background animations and the search for Obsidian vaults are gone; the custom color now uses the system picker."
+  "notes": "Wire en blanco y negro. Se fueron el selector de color y toda la sección «Apariencia»: los fondos animados, la imagen, las figuras, las esquinas y la letra de los títulos. Wire gasta mucho menos procesador y batería con la ventana abierta, y el negro puro ahorra energía en las pantallas OLED. Un color solo aparece si algo pide tu atención. Las estadísticas también sirven ahora para mostrar cuánto se usa Wire.",
+  "notes_en": "Wire in black and white. The color picker and the whole Appearance section are gone: animated backgrounds, the image, patterns, corners and heading fonts. Wire uses far less processor and battery with the window open, and pure black saves power on OLED screens. A color only shows up when something needs your attention. Usage statistics now also serve to show how much Wire is used."
 }

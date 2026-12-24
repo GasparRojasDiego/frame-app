@@ -1,16 +1,16 @@
 {
-  "version": "0.1.16",
-  "notes": "Wire más ligero: menos código, menos peso y menos memoria con la ventana abierta. El fondo usa menos tarjeta gráfica y el editor abre antes. Se fueron tres animaciones de fondo que casi nadie usa y la búsqueda de bóvedas de Obsidian; el color propio usa ahora el selector del sistema.",
-  "pub_date": "2026-12-24T09:42:18Z",
+  "version": "0.1.17",
+  "notes": "Wire en blanco y negro. Se fueron el selector de color y toda la sección «Apariencia»: los fondos animados, la imagen, las figuras, las esquinas y la letra de los títulos. Wire gasta mucho menos procesador y batería con la ventana abierta, y el negro puro ahorra energía en las pantallas OLED. Un color solo aparece si algo pide tu atención. Las estadísticas también sirven ahora para mostrar cuánto se usa Wire.",
+  "pub_date": "2026-12-24T12:39:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.16/Wire_0.1.16_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZnQwNGwzcitFMnBGQmtVeXA3YlFJR1NBV1BORFl6aTFzYXJKd3pCOFcxYmxnd0ljbkllNWtBUnkwT0VicHY3d3VZajBmaDkvb3A2dGNYdXp6eExBL1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA1MDE0CWZpbGU6V2lyZV8wLjEuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNgpWNTM0U0VxWXkvRUhqKzZWc0xaaUdXaXR4UHpkTFdsR2ZNNDVQQkNoRVFQN21BdW00cEZSbnZZQmVqck9yeFVpa092TjV5b1o3Sm1QYXJUVWl4Tk9Bdz09Cg=="
+      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.17/Wire_0.1.17_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZnYydTNwc1pYODhralR0WjFKZHZIU284RW5GR2JobFRIdmNOd3BkcmNxbmU5QzJRR0xHakFCemgzWks0WXlmZ3NiUktiYnBRVTN4YWRtcGN0aGtsYmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE1MzEwCWZpbGU6V2lyZV8wLjEuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNwpXOGJBUzZhZkFYM1N5ZGw2eVNNU081U01DazJvdHlPeUh0d09HZDg0ZWNEVm5uenVtWXJPZnJrNTlOM0I5N1hNK1Q3aE8zMEtxeGg4aFR5RTJwd3FDQT09Cg=="
     }
   },
   "wire": {
-    "size": 5046948,
+    "size": 5034864,
     "minimum": "0.1.0",
-    "notes_en": "A lighter Wire: less code, a smaller app and less memory with the window open. The background uses less of the graphics card and the editor opens sooner. Three little-used background animations and the search for Obsidian vaults are gone; the custom color now uses the system picker."
+    "notes_en": "Wire in black and white. The color picker and the whole Appearance section are gone: animated backgrounds, the image, patterns, corners and heading fonts. Wire uses far less processor and battery with the window open, and pure black saves power on OLED screens. A color only shows up when something needs your attention. Usage statistics now also serve to show how much Wire is used."
   }
 }
