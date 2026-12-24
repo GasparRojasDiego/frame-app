@@ -1,16 +1,16 @@
 {
-  "version": "0.1.14",
-  "notes": "Muchos arreglos pequeños: el grafo se recupera solo si Windows reinicia la tarjeta gráfica, el clic derecho en un enlace ya no lo abre, los atajos no actúan detrás de un cuadro, las Bases conservan su segundo orden y filtran bien por enlaces, y Wire vuelve a mostrarse cuando la actualizas tú. Si la dirección de las actualizaciones falla, prueba con otra.",
-  "pub_date": "2026-12-24T07:25:34Z",
+  "version": "0.1.15",
+  "notes": "El respaldo semanal y la restauración funcionan con cualquier nombre de nota: antes se cortaban si la tercera letra llevaba tilde, como en «Guía». Si un respaldo falla, Wire te avisa y lo repite.",
+  "pub_date": "2026-12-24T08:03:42Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.14/Wire_0.1.14_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZnJWRko3VzRUbEhzaWwxOGNOU3E0c3lwM25LYnBGU2RleWxlWVF1ZWxoZHRqdVdZeTFVbEMzMFUxekQrcUIzUk1yNHRUUksySUhqWTYzZUZNS1VqblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk2NTY4CWZpbGU6V2lyZV8wLjEuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNApzWnVtZW9nUmZndzZBby94TnJHd2cyRUhOUjgxWDI1QUJrV0JianFXTmdEbnFXcmlUMHlCc2FRQ2s2NTliWTA4VEhoWE8wL2xZYndnUE0zSzZ2Q3FEZz09Cg=="
+      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.15/Wire_0.1.15_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZmpSY1JleEgycXN3ZG5LUXd4Tit4d2dHNG9BSkZvTnljL1p1bWtHcVRFYmZQTkY0cittUFRPM3lFMWpORGh2blQ2UEk0N1dzem9UL0pidFBZcUk5UEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk4ODE0CWZpbGU6V2lyZV8wLjEuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNQpOVi94elFkMVp4R0JRREVOYXNhcGV6ZnEvamlNVWd5YTkzeldwZit1MGovL0Q2L05GNGtEUVBPWEZqWE9hLzI1STVuQ05vczVlL2phZjRoRTQ3Y2hBUT09Cg=="
     }
   },
   "wire": {
-    "size": 5174888,
+    "size": 5175173,
     "minimum": "0.1.0",
-    "notes_en": "Many small fixes: the graph recovers by itself if Windows resets the graphics card, right-clicking a link no longer opens it, shortcuts do nothing behind a dialog, Bases keep their second sort and filter by links correctly, and Wire shows itself again when you update it. If the update address fails, it tries another one."
+    "notes_en": "The weekly backup and restore now work with any note name: they used to stop if the third letter had an accent, as in “Guía”. If a backup fails, Wire tells you and tries again."
   }
 }

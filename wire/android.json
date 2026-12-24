@@ -1,10 +1,10 @@
 {
-  "version": "0.1.14",
-  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.14/Wire-0.1.14.apk",
-  "sha256": "0aa285887c5c7e981ce35c3f19bf425d5a1e35a410a88a8249c88b14dcf0937b",
-  "size": 7237950,
+  "version": "0.1.15",
+  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.15/Wire-0.1.15.apk",
+  "sha256": "eeb6fe3978a8c920a16c319ae95e4a39a9b03d97d602f8b48fcdbac7fac53320",
+  "size": 7237830,
   "date": "2026-12-24",
   "minimum": "0.1.0",
-  "notes": "Muchos arreglos pequeños: el grafo se recupera solo si Windows reinicia la tarjeta gráfica, el clic derecho en un enlace ya no lo abre, los atajos no actúan detrás de un cuadro, las Bases conservan su segundo orden y filtran bien por enlaces, y Wire vuelve a mostrarse cuando la actualizas tú. Si la dirección de las actualizaciones falla, prueba con otra.",
-  "notes_en": "Many small fixes: the graph recovers by itself if Windows resets the graphics card, right-clicking a link no longer opens it, shortcuts do nothing behind a dialog, Bases keep their second sort and filter by links correctly, and Wire shows itself again when you update it. If the update address fails, it tries another one."
+  "notes": "El respaldo semanal y la restauración funcionan con cualquier nombre de nota: antes se cortaban si la tercera letra llevaba tilde, como en «Guía». Si un respaldo falla, Wire te avisa y lo repite.",
+  "notes_en": "The weekly backup and restore now work with any note name: they used to stop if the third letter had an accent, as in “Guía”. If a backup fails, Wire tells you and tries again."
 }
