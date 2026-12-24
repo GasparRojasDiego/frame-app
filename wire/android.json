@@ -1,10 +1,10 @@
 {
-  "version": "0.1.17",
-  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.17/Wire-0.1.17.apk",
-  "sha256": "f7ae2fb4c018064ad6b31e74d74eb5c4c07b51690c8d14e36d72014d81a3daaf",
-  "size": 7224418,
+  "version": "0.1.18",
+  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.18/Wire-0.1.18.apk",
+  "sha256": "4d6ac5564336a6a4d182a85ace276bee76c35363b856641cb2b854ff6c4d2b58",
+  "size": 5145869,
   "date": "2026-12-24",
   "minimum": "0.1.0",
-  "notes": "Wire en blanco y negro. Se fueron el selector de color y toda la sección «Apariencia»: los fondos animados, la imagen, las figuras, las esquinas y la letra de los títulos. Wire gasta mucho menos procesador y batería con la ventana abierta, y el negro puro ahorra energía en las pantallas OLED. Un color solo aparece si algo pide tu atención. Las estadísticas también sirven ahora para mostrar cuánto se usa Wire.",
-  "notes_en": "Wire in black and white. The color picker and the whole Appearance section are gone: animated backgrounds, the image, patterns, corners and heading fonts. Wire uses far less processor and battery with the window open, and pure black saves power on OLED screens. A color only shows up when something needs your attention. Usage statistics now also serve to show how much Wire is used."
+  "notes": "Wire pesa casi la mitad en Windows y un cuarto menos en Android, y hace lo mismo de siempre. Las notas abren antes, lo que guarda para buscar ocupa la cuarta parte y, cerrada, gasta menos memoria. Si el visor de Windows falla, la ventana vuelve sola. Si otro equipo cambia una nota mientras baja, llega la versión de ahora, sin avisos falsos. En Android ya se abren los archivos adjuntos.",
+  "notes_en": "Wire weighs almost half as much on Windows and a quarter less on Android, and does what it always did. Notes open sooner, what it saves for searching takes a quarter of the space and, while closed, it uses less memory. If the Windows viewer crashes, the window comes back by itself. If another device changes a note while it downloads, you get the current version, with no false alarms. On Android, attachments now open."
 }
