@@ -28,14 +28,14 @@
   </header>
   <main id="contenido" class="container legal">
     <h1>Política de Privacidad de Wire</h1>
-    <p><strong>Versión 1.4 · Vigente desde el 1 de noviembre de 2026</strong> (añade la sincronización permanente). <a href="en.html" hreflang="en" lang="en">Read it in English</a>.</p>
+    <p><strong>Versión 1.5 · Vigente desde el 24 de diciembre de 2026</strong> (nombra a todas las IA que pueden conectarse, el historial y los respaldos, y aclara qué queda al desinstalar). <a href="en.html" hreflang="en" lang="en">Read it in English</a>.</p>
 
     <h2>1. Responsable</h2>
     <p><strong>VT Asvent</strong>, entidad de desarrollo de software en formación, Perú. Correo para asuntos de privacidad: <strong>vt.asvent@gmail.com</strong>.</p>
 
     <h2>2. Principio</h2>
     <p>Wire funciona en tus equipos y sincroniza tus archivos directamente con tu Google Drive. Mientras no actives nada más, tus archivos no pasan por ningún servidor de VT Asvent.</p>
-    <p>La <strong>nube de Wire</strong> es opcional. Solo existe si la activas, para usar tu bóveda desde Claude y para sumar equipos nuevos con un solo inicio de sesión. VT Asvent no usa lo que guarda para nada distinto de prestarte esas funciones.</p>
+    <p>La <strong>nube de Wire</strong> es opcional. Solo existe si la activas, para usar tu bóveda desde tus IA y para sumar equipos nuevos con un solo inicio de sesión. VT Asvent no usa lo que guarda para nada distinto de prestarte esas funciones.</p>
     <p>Wire también envía <strong>estadísticas de uso</strong>: cifras para saber si funciona bien y qué mejorar, nunca tus archivos. Te avisa antes de enviar nada y puedes apagarlas cuando quieras (sección 7).</p>
 
     <h2>3. Qué datos usa Wire en tus equipos</h2>
@@ -47,28 +47,30 @@
       <li><strong>Tu perfil y tus ajustes</strong> (nombre, foto, nombre del equipo, idioma y apariencia).</li>
       <li><strong>Un registro de la sincronización</strong> (qué archivo se subió o se bajó, cuándo y con qué cuenta).</li>
       <li><strong>Contadores de uso y de fallos</strong>, hasta 30 días, a la espera de enviarse como estadísticas (sección 7).</li>
+      <li><strong>El historial de tus notas y las copias de la base de Wire</strong>: versiones anteriores de cada nota y una copia diaria del registro interno, para recuperarlas si algo falla. No salen de tu equipo.</li>
+      <li><strong>El respaldo semanal</strong>, solo si lo activas: un archivo .zip con toda tu bóveda, en la carpeta o en la cuenta de Google que elijas. No pasa por ningún servidor de VT Asvent.</li>
     </ul>
 
     <h2>4. La nube de Wire (opcional)</h2>
-    <p>Solo funciona si pulsas <strong>Activar</strong> en la pantalla Claude de la app. Corre en Cloudflare (Workers y D1), que la aloja por encargo de VT Asvent, y guarda:</p>
+    <p>Solo funciona si pulsas <strong>Activar</strong> en la pantalla Claude de la app. Mientras Wire esté en pruebas, solo la pueden activar las cuentas que VT Asvent admite. Corre en Cloudflare (Workers, Durable Objects y D1), que la aloja por encargo de VT Asvent, y guarda:</p>
     <ul>
       <li><strong>El permiso de acceso de cada cuenta de Google que conectaste</strong>, cifrado con AES-256-GCM. Permite que la nube trabaje con tu Drive aunque tus equipos estén apagados. Solo sale de allí hacia otro de tus equipos, cuando inicias sesión en él con una de esas cuentas.</li>
       <li><strong>El correo y el espacio de cada cuenta.</strong></li>
       <li><strong>Un índice de la carpeta de Wire en tu Drive</strong>: nombre, ruta, tamaño, fechas y suma de control de cada archivo.</li>
       <li><strong>El texto de tus notas, PDF y documentos de esa carpeta</strong>, para poder buscar en ellos. Este texto no lleva un cifrado propio de Wire, porque debe poder buscarse; queda protegido por el cifrado en reposo de Cloudflare.</li>
-      <li><strong>El estado de tus equipos</strong>: nombre, sistema, versión, última conexión, archivos pendientes y las órdenes que Claude les dejó.</li>
+      <li><strong>El estado de tus equipos</strong>: nombre, sistema, versión, última conexión, archivos pendientes, las órdenes que una IA les dejó y los límites que les pones a las IA (carpetas de solo lectura y cuántos archivos pueden tocar).</li>
       <li><strong>Tu perfil</strong> (nombre, foto e idioma), para que sea el mismo en todos tus equipos.</li>
-      <li><strong>Datos técnicos del acceso de Claude</strong>: la aplicación registrada, los códigos de un solo uso y las sesiones, que caducan.</li>
+      <li><strong>Datos técnicos del acceso de cada IA</strong>: la aplicación registrada, los códigos de un solo uso y las sesiones, que caducan.</li>
     </ul>
     <p>Para leer un PDF o un documento de Office, la nube crea por un momento una copia de Google Docs en tu Drive, extrae el texto y borra esa copia.</p>
 
-    <h2>5. Claude</h2>
-    <p>Si conectas Wire a Claude, de Anthropic, Claude puede buscar, leer, crear, editar, mover y mandar a la papelera archivos de la carpeta de Wire, ver el estado de tus equipos y pedirles que sincronicen o se pausen. Solo se autoriza con el código de un solo uso que muestra tu app, y hace lo que tú le pides en tu conversación.</p>
-    <p>Lo que Claude lee pasa a esa conversación y desde ese momento queda bajo las condiciones y la política de privacidad de Anthropic. VT Asvent no recibe tus conversaciones.</p>
+    <h2>5. Las IA que conectas</h2>
+    <p>Puedes conectar a la nube de Wire los asistentes Claude (Anthropic), ChatGPT (OpenAI) y Grok (xAI), y los editores Cursor y Visual Studio Code. También pueden conectarse programas de tu propio equipo, como Claude Code, Codex o Gemini CLI. La que conectes puede buscar, leer, crear, editar, mover y mandar a la papelera archivos de la carpeta de Wire, ver el estado de tus equipos y pedirles que sincronicen o se pausen. Cada una se autoriza por separado, con el código de un solo uso que muestra tu app. Respeta los límites que fijas en Wire y puedes desconectarlas a todas con un botón.</p>
+    <p>Lo que una IA lee pasa a tu conversación con ella y desde ese momento queda bajo las condiciones y la política de privacidad de la empresa que la ofrece. VT Asvent no recibe tus conversaciones.</p>
 
     <h2>6. Permisos de Google</h2>
     <p>Wire solicita únicamente el permiso <code>https://www.googleapis.com/auth/drive.file</code>: ver, crear, descargar, modificar y mandar a la papelera solo los archivos de Google Drive que el mismo Wire crea. Wire no puede ver el resto de tu Drive, tu correo ni ningún otro dato de tu cuenta.</p>
-    <p>El uso y la transferencia que Wire hace de la información recibida de las APIs de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las APIs de Google</a>, incluidos los requisitos de Uso Limitado. Esa información se usa solo para sincronizar tus archivos y para las funciones de la nube de Wire que activas. No se usa para publicidad, no se vende, no se usa para entrenar modelos de inteligencia artificial y solo llega a Claude cuando tú lo conectas y se lo pides.</p>
+    <p>El uso y la transferencia que Wire hace de la información recibida de las APIs de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las APIs de Google</a>, incluidos los requisitos de Uso Limitado. Esa información se usa solo para sincronizar tus archivos y para las funciones de la nube de Wire que activas. No se usa para publicidad, no se vende, no se usa para entrenar modelos de inteligencia artificial y solo llega a una IA cuando tú la conectas y se lo pides.</p>
 
     <h2>7. Estadísticas de uso</h2>
     <p>Wire envía a VT Asvent cifras sobre cómo funciona, para encontrar fallos y decidir qué mejorar. Vienen encendidas, pero <strong>no sale nada hasta que ves el aviso en la app</strong>, y puedes apagarlas en <strong>Ajustes, Privacidad</strong>. Funcionan aunque no actives la nube de Wire.</p>
@@ -82,7 +84,7 @@
     </ul>
     <p><strong>Qué nunca se envía</strong>: nombres de archivos o carpetas, rutas, contenido, tu correo, tu nombre, tu foto, tus permisos de acceso ni información que Wire obtenga de tus cuentas de Google. El servidor descarta además cualquier texto que parezca un correo o una ruta.</p>
     <p><strong>País</strong>: Cloudflare lo deduce de la conexión y es lo único que se guarda de ella. La dirección IP no se guarda.</p>
-    <p><strong>Si usas la nube de Wire</strong>, tus equipos se unen con un seudónimo calculado en el servidor, para contar personas y no instalaciones; no contiene tu correo ni tu nombre, pero VT Asvent tiene la clave que lo calcula, así que en ese caso las estadísticas son seudónimas y no anónimas. La nube también cuenta las llamadas de Claude por herramienta, su duración y su tamaño, sin guardar lo que se lee o se escribe.</p>
+    <p><strong>Si usas la nube de Wire</strong>, tus equipos se unen con un seudónimo calculado en el servidor, para contar personas y no instalaciones; no contiene tu correo ni tu nombre, pero VT Asvent tiene la clave que lo calcula, así que en ese caso las estadísticas son seudónimas y no anónimas. La nube también cuenta las llamadas de las IA por herramienta, su duración y su tamaño, sin guardar lo que se lee o se escribe.</p>
     <p><strong>Para qué</strong>: solo para mantener y mejorar Wire. Las ve únicamente el responsable de Wire, en un panel privado con doble verificación. No se venden, no se usan para publicidad ni para identificarte. Viven en una base de datos separada de la nube de Wire.</p>
 
     <h2>8. Lo que Wire no hace</h2>
@@ -92,24 +94,24 @@
     <ul>
       <li><strong>Google</strong> (Drive e inicio de sesión): siempre, porque tus archivos viven en tu Drive.</li>
       <li><strong>Cloudflare</strong> (alojamiento de la nube y de las estadísticas): la nube, solo si la activas; las estadísticas, mientras estén encendidas. Puede tratar datos técnicos de conexión, como la dirección IP, para operar y proteger su red.</li>
-      <li><strong>Anthropic</strong> (Claude): solo si conectas Wire a Claude.</li>
+      <li><strong>La empresa de cada IA que conectes</strong>: Anthropic (Claude), OpenAI (ChatGPT y Codex), xAI (Grok), Google (Gemini CLI), Cursor o Microsoft (Visual Studio Code). Solo la que conectes.</li>
       <li><strong>GitHub</strong> (actualizaciones): Wire consulta allí si hay una versión nueva y la descarga. No envía datos personales; GitHub recibe la dirección IP, como cualquier web.</li>
     </ul>
     <p>Estos servicios operan fuera del Perú, de modo que usarlos implica un flujo transfronterizo de datos.</p>
 
     <h2>10. Tu control</h2>
     <ul>
-      <li><strong>Borrar todo de la nube</strong> (pantalla Claude): elimina de inmediato tus llaves, el índice, los textos, tu perfil, tus equipos y los accesos de Claude. Las copias técnicas de recuperación de Cloudflare desaparecen solas en un máximo de 30 días. Tus archivos siguen en tu Drive.</li>
+      <li><strong>Borrar todo de la nube</strong> (pantalla Claude): elimina de inmediato tus llaves, el índice, los textos, tu perfil, tus equipos y los accesos de las IA. Las copias técnicas de recuperación de Cloudflare desaparecen solas en un máximo de 30 días. Tus archivos siguen en tu Drive.</li>
       <li><strong>Quitar una cuenta</strong> borra su permiso de acceso de tu equipo y, si la nube está activa, también de la nube. Tus archivos siguen en tu Drive.</li>
       <li><strong>Cerrar sesión</strong> quita de ese equipo todas las cuentas y lo desvincula de la nube. Tu bóveda sigue en tu equipo y en tu Drive.</li>
       <li><strong>Apagar las estadísticas</strong> (Ajustes, Privacidad): borra los contadores de ese equipo y lo enviado desde esa instalación, y si no hay internet lo pide al volver la conexión. <strong>Borrar todo de la nube</strong> borra también lo asociado a tu seudónimo.</li>
-      <li>Puedes retirarle el acceso a Wire desde <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> y a Claude desde los conectores de Claude.</li>
+      <li>Puedes retirarle el acceso a Wire desde <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> y a todas las IA con «Desconectar todas las IA», en la pantalla Claude de la app.</li>
       <li><strong>Apagar la sincronización permanente</strong> (Ajustes, Archivos en este equipo): eliges conservar lo descargado o borrarlo de ese equipo. Borrar quita solo lo que Wire descargó. Tu Drive y tus otros equipos no cambian.</li>
-      <li>Desinstalar Wire borra sus datos de ese equipo. La copia de Documentos/Wire Archivos no se borra sola: quítala antes desde Ajustes o bórrala después a mano. Lo subido a tu Drive es tuyo y lo administras desde Google Drive.</li>
+      <li><strong>Desinstalar Wire</strong> no borra tu bóveda ni lo que hay en la nube. En Android se borran los datos internos de la app; en Windows quedan en tu usuario, salvo que marques la opción de borrarlos al desinstalar. Para no dejar nada, usa antes Borrar todo de la nube y Cerrar sesión. La copia de Documentos/Wire Archivos no se borra sola: quítala antes desde Ajustes o bórrala después a mano. Lo subido a tu Drive es tuyo y lo administras desde Google Drive.</li>
     </ul>
 
     <h2>11. Seguridad</h2>
-    <p>Todas las comunicaciones usan HTTPS. Los permisos de Google van cifrados en tu equipo y en la nube, y Cloudflare cifra la base de datos en reposo con AES-256. Los accesos de Claude caducan cada hora y se renuevan por rotación. Ninguna medida es absoluta: si detectamos un incidente que afecte tus datos, te avisaremos por los medios disponibles.</p>
+    <p>Todas las comunicaciones usan HTTPS. Los permisos de Google van cifrados en tu equipo y en la nube, y Cloudflare cifra la base de datos en reposo con AES-256. Los accesos de las IA caducan cada hora y se renuevan por rotación. Ninguna medida es absoluta: si detectamos un incidente que afecte tus datos, te avisaremos por los medios disponibles.</p>
 
     <h2>12. Conservación</h2>
     <p>Lo que está en tus equipos dura mientras tengas Wire. Lo que está en la nube dura mientras la tengas activa; se actualiza cuando cambian tus archivos y desaparece al borrarla. De las estadísticas, los fallos se conservan 90 días y los contadores por día 400 días; después se borran solos.</p>

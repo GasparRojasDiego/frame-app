@@ -1,16 +1,16 @@
 {
-  "version": "0.1.12",
-  "notes": "El grafo estrena siete paletas de color (una en grises), los nombres de los círculos se pueden ocultar y los ajustes de los círculos y de los enlaces van por separado. Por dentro, el código queda más corto y ordenado. Incluye lo de la 0.1.11: figuras para el grafo (círculo, estrella, corazón, esfera, cubo y Saturno), la apariencia de Frame, e Inicio y Drive en una sola pantalla.",
-  "pub_date": "2026-11-13T14:25:11Z",
+  "version": "0.1.13",
+  "notes": "Tus notas, a salvo de más cosas: si dos equipos o una IA cambian la misma nota a la vez, Wire junta los cambios o guarda las dos versiones; una nota movida o borrada en otro equipo ya no vuelve; y si algo se borra de golpe, te dice cuáles archivos son antes de tocar nada. Puedes restaurar un respaldo en una carpeta nueva, desconectar a todas las IA con un botón y ver la misma nota en dos paneles que se editan a la vez. Sin el foco, Wire deja de dibujar y casi no gasta procesador. Se actualiza solo cuando su ventana está cerrada.",
+  "pub_date": "2026-12-24T06:23:07Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.12/Wire_0.1.12_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZmlCcXB5cXVVdExPWWVia0QxNDhyclB2eGVjVFVscWZJZkJVdStjNEI4a0I4V1FjUTZpVGdZQTUwWm9SSTlKcWk3Yno3N1NtNWhCM3l1SnZ2L3VHeEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NTc5MTYzCWZpbGU6V2lyZV8wLjEuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMgpSSW5MT2NzYnJPWTRhckJZTE5SLzhxOHVUZjVZV2s0Q2tnQUNqM0xqZFZZNGM3THRyVkxzdUJpanBhVlQwUUh5d053N2d4RXo2SEI3OUFxdksvVUhEZz09Cg=="
+      "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.13/Wire_0.1.13_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUanRtNDI1b0tQZnZteTA2U2NyZUFseE1MTlljaWNmdEVIajVPTFVOVmJOWkhEKzZ2aGkxcmc0SUx1a0Vxd1NSQTJNa0ZrZUZxS1ViRENYbkdvUTk1THd2dnlQd3hYYnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkyNDcwCWZpbGU6V2lyZV8wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpvRy9LSTIrYjJpUmtieGd3Mkp3bURIY0JJUUp2bGVpOXNFMXBlbGorV1pLcVhTZ3k3Z1Y0c0V4b2pjVnE3OW5xL21sN0pTOFZrNzNjNnJ0M2VzVWJDdz09Cg=="
     }
   },
   "wire": {
-    "size": 5123522,
+    "size": 5189215,
     "minimum": "0.1.0",
-    "notes_en": "The graph gets seven color palettes (one in grays), circle names can be hidden, and circle and link settings are now separate. Under the hood, the code is shorter and tidier. Includes everything from 0.1.11: graph shapes (circle, star, heart, sphere, cube and Saturn), Frame's look, and Home and Drive in a single screen."
+    "notes_en": "Your notes are safe from more things: if two devices or an AI change the same note at once, Wire merges the changes or keeps both versions; a note moved or deleted on another device no longer comes back; and if many files vanish at once, it tells you which ones before touching anything. You can restore a backup into a new folder, disconnect every AI with one button, and edit the same note in two panes at once. Without focus, Wire stops drawing and uses almost no processor. It updates itself only while its window is closed."
   }
 }

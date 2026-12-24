@@ -1,10 +1,10 @@
 {
-  "version": "0.1.12",
-  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.12/Wire-0.1.12.apk",
-  "sha256": "07cd51f120f93c71a4f1be226ef63defc9b594872c550ede718711ead734b89a",
-  "size": 7181202,
-  "date": "2026-11-13",
+  "version": "0.1.13",
+  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/wire-v0.1.13/Wire-0.1.13.apk",
+  "sha256": "c5a45fbf533b1abd4a6659c597bef12c06d0c109c514e1302101942b7e595f2b",
+  "size": 7236790,
+  "date": "2026-12-24",
   "minimum": "0.1.0",
-  "notes": "El grafo estrena siete paletas de color (una en grises), los nombres de los círculos se pueden ocultar y los ajustes de los círculos y de los enlaces van por separado. Por dentro, el código queda más corto y ordenado. Incluye lo de la 0.1.11: figuras para el grafo (círculo, estrella, corazón, esfera, cubo y Saturno), la apariencia de Frame, e Inicio y Drive en una sola pantalla.",
-  "notes_en": "The graph gets seven color palettes (one in grays), circle names can be hidden, and circle and link settings are now separate. Under the hood, the code is shorter and tidier. Includes everything from 0.1.11: graph shapes (circle, star, heart, sphere, cube and Saturn), Frame's look, and Home and Drive in a single screen."
+  "notes": "Tus notas, a salvo de más cosas: si dos equipos o una IA cambian la misma nota a la vez, Wire junta los cambios o guarda las dos versiones; una nota movida o borrada en otro equipo ya no vuelve; y si algo se borra de golpe, te dice cuáles archivos son antes de tocar nada. Puedes restaurar un respaldo en una carpeta nueva, desconectar a todas las IA con un botón y ver la misma nota en dos paneles que se editan a la vez. Sin el foco, Wire deja de dibujar y casi no gasta procesador. Se actualiza solo cuando su ventana está cerrada.",
+  "notes_en": "Your notes are safe from more things: if two devices or an AI change the same note at once, Wire merges the changes or keeps both versions; a note moved or deleted on another device no longer comes back; and if many files vanish at once, it tells you which ones before touching anything. You can restore a backup into a new folder, disconnect every AI with one button, and edit the same note in two panes at once. Without focus, Wire stops drawing and uses almost no processor. It updates itself only while its window is closed."
 }
