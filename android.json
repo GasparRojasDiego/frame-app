@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "minimum": "1.3.1",
-  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/android-v2.0.2/Frame-Android.apk",
-  "sha256": "b469c752719d87013695cee791195a156d7fee0506847f33d22c1a84d3a12457",
-  "size": 11789307,
-  "date": "2026-11-18T01:22:35Z"
+  "url": "https://github.com/GasparRojasDiego/frame-app/releases/download/android-v2.0.3/Frame-Android.apk",
+  "sha256": "be45dc879bad7f654dc4ba9aec94543c3d6364de356e43f2d86a0b73b87462bd",
+  "size": 11793727,
+  "date": "2026-12-25T13:29:37Z"
 }
