@@ -14,7 +14,7 @@ Frame es un producto de **Asvent**. La seguridad de quienes lo usan es prioritar
 
 **No abras un reporte público.** Usa el reporte privado de GitHub:
 
-➡️ [Reportar una vulnerabilidad](https://github.com/GasparRojasDiego/frame-app/security/advisories/new)
+➡️ [Reportar una vulnerabilidad](https://github.com/vt-asvent/frame-app/security/advisories/new)
 
 Incluye, si puedes:
 
@@ -33,4 +33,4 @@ Recibirás respuesta por el mismo canal. Mientras investigamos, te pedimos no di
   Get-FileHash .\Frame-Setup.exe -Algorithm SHA256
   ```
 
-- Este repositorio solo contiene la página de descarga y los instaladores oficiales. El código fuente de Frame no es público.
+- Este repositorio solo contiene la página de descarga y los instaladores oficiales. El código de la app para Windows está en [vt-asvent/Frame](https://github.com/vt-asvent/Frame), para consulta.

@@ -7,14 +7,14 @@
 
 <p align="center">
   <a href="https://vt-asvent.github.io/frame-app/"><b>Página oficial</b></a> ·
-  <a href="https://github.com/GasparRojasDiego/frame-app/releases/latest/download/Frame-Setup.exe"><b>Descargar para Windows</b></a> ·
-  <a href="https://github.com/GasparRojasDiego/frame-app/releases">Versiones</a> ·
+  <a href="https://github.com/vt-asvent/frame-app/releases/latest/download/Frame-Setup.exe"><b>Descargar para Windows</b></a> ·
+  <a href="https://github.com/vt-asvent/frame-app/releases">Versiones</a> ·
   <a href="SECURITY.md">Seguridad</a>
 </p>
 
 ---
 
-Frame reúne en una sola aplicación de escritorio lo que normalmente exige varias: **asignaturas, tareas, sesiones de estudio, hábitos, calendario, tu música con su letra sincronizada, grabaciones de voz e informes**, con Gmail, YouTube y Classroom integrados. Funciona sin conexión, guarda tus datos primero en tu equipo y está en español y en inglés.
+Frame reúne en una sola aplicación de escritorio lo que normalmente exige varias: **asignaturas, tareas, sesiones de estudio, hábitos, calendario, tu música con su letra sincronizada, grabaciones de voz e informes**, con Gmail, YouTube y Classroom integrados. Funciona sin conexión, guarda tus datos primero en tu equipo y está en ocho idiomas.
 
 - **Gratis y sin anuncios.**
 - **Windows 10 (1809+) y 11 de 64 bits**, y Android 8 o superior (tablets y teléfonos).

@@ -112,7 +112,8 @@
       fill('[data-version-short]', 'Versión ' + v.version);
       if (typeof v.size === 'number' && v.size > 0) fill('[data-size]', Math.round(v.size / 1048576) + ' MB');
       if (typeof v.date === 'string') {
-        var d = new Date(v.date);
+        // Una fecha sin hora es un día, no la medianoche de Londres: en Perú se leía el día anterior.
+        var d = new Date(/^\d{4}-\d\d-\d\d$/.test(v.date) ? v.date + 'T12:00' : v.date);
         if (!isNaN(d.getTime())) fill('[data-date]', d.toLocaleDateString('es-PE', { day: 'numeric', month: 'long', year: 'numeric' }));
       }
       if (typeof v.sha256 === 'string' && /^[a-f0-9]{64}$/i.test(v.sha256)) fill('[data-sha]', v.sha256.toUpperCase());
