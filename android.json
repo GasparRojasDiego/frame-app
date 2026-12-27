@@ -1,8 +1,8 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "minimum": "1.3.1",
-  "url": "https://github.com/vt-asvent/frame-app/releases/download/android-v2.0.6/Frame-Android.apk",
-  "sha256": "0ab569daae95f107a1a03e34993155a90afa83c9edbca157f5d932b7910432f7",
-  "size": 12036283,
-  "date": "2026-12-26T21:26:08Z"
+  "url": "https://github.com/vt-asvent/frame-app/releases/download/android-v2.0.7/Frame-Android.apk",
+  "sha256": "9e08b45faf31d018993c7c8367f18f8f08e80430adfb0b61bb96b30008bb7a68",
+  "size": 8712759,
+  "date": "2026-12-27T13:20:38Z"
 }
